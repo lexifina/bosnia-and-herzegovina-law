@@ -1,0 +1,3 @@
+# Ustav Bosne i Hercegovine (sr)
+
+Text of the Constitution of Bosnia and Herzegovina (Annex 4 to the General Framework Agreement for Peace) in srpski as published by the Constitutional Court of Bosnia and Herzegovina (<https://www.ustavnisud.ba/public/down/USTAV_BOSNE_I_HERCEGOVINE_srp.pdf>, sha256 ce4008a1156ac7abfb58583686f9c11e5da2a0bd2ae1eee1df17399946010367), retrieved 2026-12-11. It is the translation of the Constitution as enacted on 14 December 1995: this is the text as at 1995-12-14; later amendments are not reflected here (current text in English at ../). One file per article with the file names of ../ (art-01.md ... art-12.md, annex-i.md, annex-ii.md, preamble.md). Reproduce: `python -X utf8 tools/constitution/bih_languages.py --repo .`
