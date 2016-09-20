@@ -1,0 +1,2 @@
+# Član 28e.
+(Nadležnost sportskih saveza lica s invaliditetom) Sportski savezi lica s invaliditetom Bosne i Hercegovine nadležni su za: a) organiziranje i provođenje sistema takmičenja, b) zastupanje i predstavljanje sporta za lica s invaliditetom u međunarodnim sportskim organizacijama, c) pripremanje i nastupanje državnih reprezentacija na zvaničnim međunarodnim takmičenjima, d) utvrđivanje programa razvoja u skladu sa Strategijom, e) saradnju s nadležnim sportskim i drugim organima Bosne i Hercegovine.
