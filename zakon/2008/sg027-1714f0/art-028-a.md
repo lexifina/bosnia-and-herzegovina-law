@@ -1,0 +1,2 @@
+# Član 28a.
+(Amaterski sportski klub lica s invaliditetom) Amaterski sportski klub lica s invaliditetom je dobrovoljna nevladina neprofitna organizacija koja se organizira kao udruženje građana za obavljanje sportske djelatnosti u skladu sa Zakonom o udruženjima i fondacijama Bosne i Hercegovine, zakonima o udruženjima i fondacijama entiteta, ovim zakonom, zakonima o sportu Republike Srpske, kantona, Brčko Distrikta Bosne i Hercegovine i drugim propisima iz oblasti sporta.
