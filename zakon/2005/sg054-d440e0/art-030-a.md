@@ -1,0 +1,5 @@
+# Član 30a.
+(1) Sigurnosnu dozvolu za pristup tajnim podacima za fizička lica koja su zaposlena u domaćim ili stranih pravnim licima, međunarodnim ili regionalnim organizacijama izdaje Državni sigurnosni organ, odnosno u skladu sa zaključenim međunarodnim sporazumima ako se radi o podacima druge zemlje ili strane organizacije.
+(2) Zahtjev za vršenje sigurnosne provjere lica iz stava (1) ovog člana podnosi se Državnom sigurnosnom organu koji će potpune zahtjeve proslijediti Obavještajnosigurnosnoj agenciji BiH.
+(3) Sigurnosna dozvola za pristup tajnim podacima licima iz stava (1) ovog člana izdaje se na osnovu obavljene sigurnosne provjere koju, na zahtjev Državnog sigurnosnog organa, obavlja Obavještajno-sigurnosna agencija BiH koja, u okviru obavljanja sigurnosnih provjera, sarađuje, prema potrebi, s drugim državnim organima i institucijama.
+(4) Odluku o postojanju, odnosno nepostojanju sigurnosnih smetnji za lica iz stava (1) ovog člana donosi ministar sigurnosti BiH i dostavlja je rukovodiocu pravnog lica iz stava (1) ovog člana.
