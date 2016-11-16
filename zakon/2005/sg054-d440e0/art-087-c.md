@@ -1,0 +1,2 @@
+# Član 87c.
+(1) Žalbe uložene protiv rješenja osoba nadležnih za izdavanje dozvola kojima je odbijen zahtjev za izdavanje dozvole za pristup tajnim podacima a koje su podnesene Zajedničkoj sigurnosno-obavještajnoj komisiji za nadzor nad radom OSABiH do stupanja na snagu ovog zakona, rješavat će se po odredbama Zakona o zaštiti tajnih podataka ("Službeni glasnik BiH", broj 54/05). (2) Stupanjem na snagu ovog zakona žalbe iz stava (1) ovog člana, će rješavati Komisija iz člana 14. odnosno člana 21. ovog zakona.
