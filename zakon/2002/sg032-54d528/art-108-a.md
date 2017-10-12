@@ -1,0 +1,2 @@
+# Član 108a.
+Ovlašćuje se Ustavnopravna komisija Predstavničkog doma da, u saradnji sa Ustavnopravnom komisijom Doma naroda Parlamentarne skupštine Bosne i Hercegovine, pripremi prijedlog službenog prečišćenog teksta Zakona o upravi i dostavi ga domovima Parlamentarne skupštine Bosne i Hercegovine radi utvrđivanja službenog prečišćenog teksta zakona u roku od 60 dana od dana stupanja na snagu ovog zakona.

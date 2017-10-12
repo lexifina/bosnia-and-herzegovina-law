@@ -1,0 +1,3 @@
+# Član 74a.
+Inspekcijski nadzor se provodi kao: 1) neposredni inspekcijski nadzor i 2) posredni inspekcijski nadzor. Neposredni inspekcijski nadzor vrši se neposrednim uvidom u opće i pojedinačne akte, uslove i način rada, proces rada, proizvode i drugu robu, isprave i druge dokumente, kao i
+obavljanjem drugih radnji u skladu sa svrhom inspekcijskog nadzora u organu čiji rad podliježe inspekcijskom nadzoru. Posredni inspekcijski nadzor vrši se uvidom u dostavljene akte, podatke i drugu dokumentaciju organa čiji rad podliježe inspekcijskom nadzoru, ako se na taj način može nesporno utvrditi činjenično stanje. Vršenje posrednog inspekcijskog nadzora ne isključuje mogućnost naknadnog vršenja neposrednog inspekcijskog nadzora.
