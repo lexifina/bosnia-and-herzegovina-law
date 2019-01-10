@@ -1,0 +1,2 @@
+# Član 51c.
+1. Presudu o zabrani rada udruženja, odnosno fondacije donosi Sud Bosne i Hercegovine. 2. Presudom kojom se izriče zabrana rada udruženja, odnosno fondacije odredit će se mjere u pogledu imovine, kao i druge neophodne mjere. 3. U postupku o zabrani rada udruženja, odnosno fondacije, pokrenutog na osnovu člana 5. stav 2. ovog zakona, shodno se primjenjuju odredbe Zakona kojim je uređen krivični postupak.
