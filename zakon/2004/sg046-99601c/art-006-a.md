@@ -1,0 +1,2 @@
+# Član 6a.
+(Uvoz) 1. Pošiljke mineralnog đubriva koje se namjeravaju uvesti u Bosnu i Hercegovinu podliježu obaveznoj kontroli na graničnom prijelazu na kojem je organizirana fitosanitarna inspekcija. 2. Nadzor nad uvozom mineralnih đubriva vrši fitosanitarni inspektor. 3. Detaljniji postupak obavezne kontrole prilikom uvoza propisuje Vijeće ministara na prijedlog Uprave, uz mišljenje nadležnih organa entiteta i Brčko Distrikta.

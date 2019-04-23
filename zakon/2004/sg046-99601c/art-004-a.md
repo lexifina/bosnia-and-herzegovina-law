@@ -1,0 +1,2 @@
+# Član 4a.
+(Skladištenje i rukovanje) 1. Mineralna đubriva u prometu moraju se skladištiti u uslovima koji osiguravaju održavanje njihovog kvaliteta i mogućnost korištenja u poljoprivrednoj proizvodnji. 2. Detaljnije uslove u pogledu skladištenja i rukovanja mineralnim đubrivima s ciljem očuvanja njihovog kvaliteta propisuje Vijeće ministara na prijedlog Uprave u saradnji s nadležnim organima entiteta i Brčko Distrikta.
