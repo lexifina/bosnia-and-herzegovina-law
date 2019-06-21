@@ -1,0 +1,4 @@
+# Član 43d.
+Prijenos podataka U skladu s članom 7., može se izvršiti prijenos ili omogućiti pristup sljedećim podacima organu u BiH koji podnese takav zahtjev: a) JMB b) ime ili naziv pravnog lica c) prezime d) djevojačko prezime e) ime jednog roditelja f) spol g) datum ro đenja h) datum smrti i) općina prebivališta j) ulica prebivališta k) poštanski broj l) država prebivališta m) državljanstvo n) mjesto zaposlenja o) broj pasoša p) broj vozačke dozvole
+q) broj lične karte r) bankovni računi otvoreni na ime pravnog lica i njihov status s) naziv organa i službeno lice koje je izreklo prekršajne sankcije t) broj rješenja ili naloga u) datum donošenja v) pravosnažnost w) prekršeni propisi x) izrečene prekršajne sankcije y) plaćanje novčanih kazni z) status izvršenja prekršajne sankcije.
+Odjeljak 10. - PRIJELAZNE I ZAVRŠNE ODREDBE
