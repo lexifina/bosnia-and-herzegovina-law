@@ -1,0 +1,8 @@
+# Član 32b.
+Direktno preuzimanje državnih službenika
+1. Državni službenik koji ima taj status u skladu sa zakonima Federacije Bosne i Hercegovine ili Republike Srpske i koji ispunjava opće uslove propisane ovim zakonom i posebne akademske i profesionalne uslove za radno mjesto koje se popunjava, može se bez oglašavanja, odnosno konkursa po bilo kojem osnovu, preuzeti u instituciju Bosne i Hercegovine.
+2. Državni službenik može se direktno preuzeti isključivo na slično radno mjesto. Agencija pravilnikom propisuje koja radna mjesta se smatraju sličnim, vodeći računa o odredbamaovog zakona i entitetskih zakona, kojima se uređuje materija kojom se definiraju statusna pitanja državnih službenika.
+3. O direktnom preuzimanju državnog službenika sklapa se sporazum između institucije BiH u koju se državni službenik preuzima i entitetskog organa državne službe, odnosno uprave iz kojeg se državni službenik preuzima, uz prethodno pribavljenu saglasnost državnog službenika. Na sporazum daju saglasnost Agencija i nadležna agencija entiteta, nakon što utvrde da državni službenik ispunjava propisane uslove za preuzimanje.
+4. U skladu sa sporazumom i dostavljenim dokazima o ispunjavanju uslova, državnog službenika postavlja Agencija, a rukovodećeg državnog službenika imenuje nadležna institucija, u skladu s ovim zakonom.
+5. Državni službenik može se pod uslovima propisanim st. 1., 2., 3. i 4. ovog člana iz institucije Bosne i Hercegovine preuzeti u organ državne službe, odnosno uprave entiteta.
+6. Odredbe st. 1., 2., 3., 4. i 5. ovog člana na odgovarajući način primjenjuju se i na Brčko Distrikt Bosne i Hercegovine.
