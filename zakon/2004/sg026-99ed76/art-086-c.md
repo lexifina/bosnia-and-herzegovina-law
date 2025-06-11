@@ -1,0 +1,2 @@
+# Član 86c.
+1. Diskriminacija iz člana 6. ovog zakona nije dozvoljena u odnosu na: a) uslove za zapošljavanje i izbor kandidata za obavljanje određenog posla; b) uslove rada i sva prava iz radnog odnosa; c) obrazovanje, osposobljavanje i usavršavanje; d) napredovanje u poslu i e) otkaz ugovora o radu. 2. Odredbe ugovora o radu, kojima se utvrđuje diskriminacija prema nekom od osnova iz člana 6. ovog zakona, ništavne su.
