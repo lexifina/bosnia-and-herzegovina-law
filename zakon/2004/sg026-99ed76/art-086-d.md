@@ -1,0 +1,2 @@
+# Član 86d.
+1. Sva lica u postupku zapošljavanja ravnopravna su na osnovu spola. 2. Nije dozvoljen nejednak tretman zasnovan na spolu u postupku zapošljavanja, trajanja radnog odnosa i otkaza ugovora o radu, osim u slučajevima: a) ako je normama, pravilima ili praksom moguće opravdati postizanje zakonitog cilja koji je proporcionalan preduzetim nužnim i opravdanim mjerama; b) uspostavljanja specijalnih veza radi postizanja jednakosti i ravnopravnosti spolova i eliminacije postojeće neravnopravnosti, odnosno zaštite spolova, na osnovu biološkog određenja.
