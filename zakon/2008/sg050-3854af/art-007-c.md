@@ -1,0 +1,3 @@
+# Član 7c.
+Izuzetno od člana 7. ovog zakona, za obračun plaća budžetskih korisnika, i to za radna mjesta: predsjedavajući i zamjenici predsjedavajućih Predstavničkog doma i Doma naroda Parlamentarne skupštine Bosne i Hercegovine, predsjedavajući radnih komisija oba doma i predsjedavajući klubova u Predstavničkom domu i Domu naroda Parlamentarne skupštine Bosne i Hercegovine, poslanici i delegati u Parlamentarnoj skupštini Bosne i Hercegovine, član Predsjedništva Bosne i Hercegovine, predsjedavajući Vijeća ministara, zamjenik predsjedavajućeg Vijeća ministara, ministar i zamjenik ministra, koristit će se osnovica iz 2024. godine.
+POGLAVLJE I. PARLAMENTARNA SKUPŠTINA BOSNE I HERCEGOVINE
