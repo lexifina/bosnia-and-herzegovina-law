@@ -1,0 +1,2 @@
+# Član 14a.
+(Ugovor sa stranim investitorom) Prilikom sklapanja ugovora sa stranim investitorima, neovisno o tome da li strani investitor ima registrirano pravno lice u Bosni i Hercegovini, Federacija Bosne i Hercegovine, Republika Srpska, Brčko distrikt Bosne i Hercegovine, ili organ na bilo kojem drugom nivou vlasti, su dužni u ugovor uvrstiti odredbu kojom se izričito i nedvosmisleno utvrđuje da će odgovornosti za eventualno nastalu štetu koja proizlazi iz takvog ugovora snositi isključivo predmetni ugovorni organ.
