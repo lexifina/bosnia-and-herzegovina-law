@@ -1,0 +1,10 @@
+# Član 239a.
+(1) Kada nadležni organ iz člana 177. stav (7) ovog zakona u obavljanju nadzora nad radom autoškola i Crvenog križa utvrdi da se autoškola ili organizaciona jedinica Crvenog križa u obavljanju svoje djelatnosti ne pridržava Zakona ili da ne ispunjava propisane uslove, organ nadležan za obrazovanje rješenjem će odrediti da se utvrđeni nedostaci otklone, a ako je to potrebno u pogledu prirode nedostataka zabranit će obavljanje jednog dijela osposobljavanja ili cjelokupnog osposobljavanja u periodu do dva mjeseca ili dok se utvrđeni nedostaci ne otklone.
+(2) Organ nadležan za obrazovanje može rješenjem zabraniti osposobljavanje kandidata za vozača motornih vozila autoškoli ili odjeljenju autoškole ili organizacionoj jedinici Crvenog križa u trajanju do dva mjeseca ako se nadležnom organu iz stava (1) ovog člana onemogući ili se ometa vršenje kontrole.
+(3) Organ nadležan za obrazovanje može predavaču teoretske nastave koji obavlja osposobljavanje kandidata iz poznavanja propisa o sigurnosti saobraćaja ili instruktoru vožnje koji obavlja osposobljavanje kandidata za vozača motornih vozila u praktičnom upravljanju vozilom, ako osposobljavanje ne obavlja u skladu s važećim propisima, privremeno zabraniti osposobljavanje kandidata na period do šest mjeseci.
+(4) Kandidatu za vozača motornih vozila koji na ispitu postupa suprotno odredbama člana 182. stav (4) ovog zakona organ nadležan za obrazovanje može zabraniti izlazak na ispit u periodu do šest mjeseci od dana izlaska na ispit na kojem je prekršaj počinjen.
+(5) Ako nadležni organ iz člana 219. stav (5) ovog zakona utvrdi da stanica tehničkog pregleda obavlja tehničke preglede suprotno pozitivnim propisima, izdat će rješenje o privremenoj zabrani rada do otklanjanja nedostataka.
+(6) Nadležni organ iz člana 219. stav (5) ovog zakona rješenjem će privremeno zabraniti rad i odrediti period za otklanjanje nedostataka stanici tehničkog pregleda za koju utvrdi da:
+1) prilikom tehničkog pregleda vozila koristi neumjeren ili neispravan uređaj ili opremu;
+2) objekat (prostor) ne zadovoljava propisane uvjete;
+3) tehnički pregled vozila obavlja lice koje nema licencu.
