@@ -1,0 +1,6 @@
+# Član 34a.
+(1) Izuzetno od člana 34. stav (3) ovog Zakona, u putničkom automobilu vozač može prevoziti dijete mlađe od dvije godine na prednjem sjedištu vozila ako vozilo nema suvozački zračni jastuk ili je suvozački zračni jastuk isključen i ako se dijete prevozi u sigurnosnoj sjedalici
+postavljenoj suprotno od smjera kretanja vozila, a koja je pričvršćena za sjedište pomoću sigurnosnog pojasa u tri tačke vezivanja ili posebnim kopčama u vozilu. Dijete u sigurnosnoj sjedalici mora biti vezano.
+(2) U putničkom automobilu na zadnjem sjedištu vozač smije prevoziti dijete mlađe od pet godina samo kada je dijete ispravno vezano u sigurnosnoj sjedalici koja je za sjedište pričvršćena pomoću sigurnosnog pojasa u tri tačke vezivanja ili posebnim kopčama u vozilu.
+(3) Vozač u putničkom automobilu smije prevoziti dijete starije od pet a mlađe od 12 godina na zadnjem sjedištu samo kada dijete sjedi na posebnom podmetaču prilagođenom njegovoj visini koji omogućava upotrebu sigurnosnog pojasa i kada je ispravno vezano sigurnosnim pojasom, ili je ispravno vezano u sigurnosnoj sjedalici koja je za sjedište pričvršćena pomoću sigurnosnog pojasa u tri tačke vezivanja ili posebnim kopčama u vozilu.
+(4) Načine i uslove prijevoza djece mlađe od 12 godina posebnim pravilnikom detaljnije propisuje ministar nadležan za poslove saobraćaja.
