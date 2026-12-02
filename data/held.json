@@ -1,6 +1,6 @@
 {
  "note": "In-scope acts (laws of the Parliamentary Assembly; rulebooks, instructions, rules of procedure and rules) listed in Službeni glasnik BiH but held back from main, each with the rule that holds it (reason) and the exact finding (detail): its text does not split cleanly into articles, its in-force day cannot be read, its Bosnian text is not served, or a later text it depends on is not read yet.",
- "count": 1706,
+ "count": 1694,
  "acts": [
   {
    "id": "",
@@ -2445,15 +2445,6 @@
    "id": "",
    "gazette": "Službeni glasnik BiH 42/03",
    "date": "2003-12-27",
-   "title": "ZAKON O IZMJENAMA I DOPUNAMA ZAKONA O TUŽILAŠTVU BOSNE I HERCEGOVINE",
-   "reason": "no_text_served",
-   "detail": "no_text_served",
-   "official_url": "https://www.sluzbenilist.ba/page/i/as0TiN5pC2Y="
-  },
-  {
-   "id": "",
-   "gazette": "Službeni glasnik BiH 42/03",
-   "date": "2003-12-27",
    "title": "ZAKON O IZMJENAMA I DOPUNAMA ZAKONA O VIJEĆU MINISTARA BOSNE I HERCEGOVINE",
    "reason": "no_text_served",
    "detail": "no_text_served",
@@ -2644,15 +2635,6 @@
    "gazette": "Službeni glasnik BiH 9/04",
    "date": "2004-03-29",
    "title": "ZAKON O NOVIM IZMJENAMA I DOPUNAMA ZAKONA O SUDU BOSNE I HERCEGOVINE",
-   "reason": "no_text_served",
-   "detail": "no_text_served",
-   "official_url": "https://www.sluzbenilist.ba/page/i/LOcStwiYohz4nh78h77sk="
-  },
-  {
-   "id": "",
-   "gazette": "Službeni glasnik BiH 9/04",
-   "date": "2004-03-29",
-   "title": "ZAKON O NOVIM IZMJENAMA I DOPUNAMA ZAKONA O TUŽILAŠTVU BOSNE I HERCEGOVINE",
    "reason": "no_text_served",
    "detail": "no_text_served",
    "official_url": "https://www.sluzbenilist.ba/page/i/LOcStwiYohz4nh78h77sk="
@@ -3079,24 +3061,6 @@
    "reason": "no_text_served",
    "detail": "no_text_served",
    "official_url": "https://www.sluzbenilist.ba/page/i/49l6LJnatvE="
-  },
-  {
-   "id": "",
-   "gazette": "Službeni glasnik BiH 35/04",
-   "date": "2004-07-29",
-   "title": "ZAKON O DOPUNAMA ZAKONA O SUDU BOSNE I HERCEGOVINE",
-   "reason": "no_text_served",
-   "detail": "no_text_served",
-   "official_url": "https://www.sluzbenilist.ba/page/i/De8SxxIyOCY="
-  },
-  {
-   "id": "",
-   "gazette": "Službeni glasnik BiH 35/04",
-   "date": "2004-07-29",
-   "title": "ZAKON O DOPUNAMA ZAKONA O TUŽILAŠTVU BOSNE I HERCEGOVINE",
-   "reason": "no_text_served",
-   "detail": "no_text_served",
-   "official_url": "https://www.sluzbenilist.ba/page/i/De8SxxIyOCY="
   },
   {
    "id": "",
@@ -3534,15 +3498,6 @@
    "id": "",
    "gazette": "Službeni glasnik BiH 50/04",
    "date": "2004-11-09",
-   "title": "ZAKON O DRŽAVNOJ GRANIČNOJ SLUŽBI",
-   "reason": "no_text_served",
-   "detail": "no_text_served",
-   "official_url": "https://www.sluzbenilist.ba/page/i/7VG6VElNp4Y="
-  },
-  {
-   "id": "",
-   "gazette": "Službeni glasnik BiH 50/04",
-   "date": "2004-11-09",
    "title": "ZAKON O HRANI",
    "reason": "no_text_served",
    "detail": "no_text_served",
@@ -3778,24 +3733,6 @@
    "gazette": "Službeni glasnik BiH 61/04",
    "date": "2004-12-29",
    "title": "ZAKON O IZMJENAMA I DOPUNAMA KRIVIČNOG ZAKONA BOSNE I HERCEGOVINE",
-   "reason": "no_text_served",
-   "detail": "no_text_served",
-   "official_url": "https://www.sluzbenilist.ba/page/i/CwTElh3MG0c="
-  },
-  {
-   "id": "",
-   "gazette": "Službeni glasnik BiH 61/04",
-   "date": "2004-12-29",
-   "title": "ZAKON O IZMJENAMA I DOPUNAMA ZAKONA O SUDU BOSNE I HERCEGOVINE",
-   "reason": "no_text_served",
-   "detail": "no_text_served",
-   "official_url": "https://www.sluzbenilist.ba/page/i/CwTElh3MG0c="
-  },
-  {
-   "id": "",
-   "gazette": "Službeni glasnik BiH 61/04",
-   "date": "2004-12-29",
-   "title": "ZAKON O IZMJENAMA I DOPUNAMA ZAKONA O TUŽILAŠTVU BOSNE I HERCEGOVINE",
    "reason": "no_text_served",
    "detail": "no_text_served",
    "official_url": "https://www.sluzbenilist.ba/page/i/CwTElh3MG0c="
@@ -5791,15 +5728,6 @@
   },
   {
    "id": "",
-   "gazette": "Službeni glasnik BiH 56/06",
-   "date": "2006-07-24",
-   "title": "ZAKON O IZMJENAMA I DOPUNAMA ZAKONA O OBAVJEŠTAJNO-SIGURNOSNOJ AGENCIJI BOSNE I HERCEGOVINE",
-   "reason": "no_text_served",
-   "detail": "no_text_served",
-   "official_url": "https://www.sluzbenilist.ba/page/i/70Zqea0zEWk="
-  },
-  {
-   "id": "",
    "gazette": "Službeni glasnik BiH 58/06",
    "date": "2006-07-31",
    "title": "ZAKON O IZMJENAMA ZAKONA O POLICIJSKIM SLUŽBENICIMA BOSNE I HERCEGOVINE",
@@ -6802,15 +6730,6 @@
    "gazette": "Službeni glasnik BiH 27/07",
    "date": "2007-04-10",
    "title": "PRAVILNIK O UVJETIMA KOJE MORA DA ISPUNJAVA CENTAR ZA OBUKU ZRAKOPLOVNOG STRUČNOG OSOBLJA NA AERODROMU",
-   "reason": "no_text_served",
-   "detail": "no_text_served",
-   "official_url": "https://www.sluzbenilist.ba/page/i/88LDbWyXPoE="
-  },
-  {
-   "id": "",
-   "gazette": "Službeni glasnik BiH 27/07",
-   "date": "2007-04-10",
-   "title": "ZAKON O IZMJENI ZAKONA O DRŽAVNOJ GRANIČNOJ SLUŽBI",
    "reason": "no_text_served",
    "detail": "no_text_served",
    "official_url": "https://www.sluzbenilist.ba/page/i/88LDbWyXPoE="
@@ -9213,15 +9132,6 @@
    "id": "",
    "gazette": "Službeni glasnik BiH 12/09",
    "date": "2009-02-10",
-   "title": "ZAKON O IZMJENAMA I DOPUNAMA ZAKONA O OBAVJEŠTAJNO-SIGURNOSNOJ AGENCIJI BOSNE I HERCEGOVINE",
-   "reason": "no_text_served",
-   "detail": "no_text_served",
-   "official_url": "https://www.sluzbenilist.ba/page/i/vtE6TWPRaAQ="
-  },
-  {
-   "id": "",
-   "gazette": "Službeni glasnik BiH 12/09",
-   "date": "2009-02-10",
    "title": "ZAKON O IZMJENAMA I DOPUNAMA ZAKONA O ZAŠTITI TAJNIH PODATAKA",
    "reason": "no_text_served",
    "detail": "no_text_served",
@@ -10203,15 +10113,6 @@
    "id": "",
    "gazette": "Službeni glasnik BiH 49/09",
    "date": "2009-07-22",
-   "title": "ZAKON O IZMJENAMA I DOPUNAMA ZAKONA O DRŽAVNOJ AGENCIJI ZA ISTRAGE I ZAŠTITU",
-   "reason": "no_text_served",
-   "detail": "no_text_served",
-   "official_url": "https://www.sluzbenilist.ba/page/i/oqMQdPv3uoI="
-  },
-  {
-   "id": "",
-   "gazette": "Službeni glasnik BiH 49/09",
-   "date": "2009-07-22",
    "title": "ZAKON O IZMJENAMA I DOPUNAMA ZAKONA O FINANSIRANJU INSTITUCIJA BOSNE I HERCEGOVINE",
    "reason": "no_text_served",
    "detail": "no_text_served",
@@ -10306,15 +10207,6 @@
    "reason": "no_text_served",
    "detail": "no_text_served",
    "official_url": "https://www.sluzbenilist.ba/page/i/vDF7cZ0tlwI="
-  },
-  {
-   "id": "",
-   "gazette": "Službeni glasnik BiH 59/09",
-   "date": "2009-07-28",
-   "title": "ZAKON O IZMJENAMA I DOPUNAMA ZAKONA O GRANIČNOJ POLICIJI BOSNE I HERCEGOVINE",
-   "reason": "no_text_served",
-   "detail": "no_text_served",
-   "official_url": "https://www.sluzbenilist.ba/page/i/vKrM0yh7lVk="
   },
   {
    "id": "",
