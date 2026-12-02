@@ -1,6 +1,6 @@
 {
  "note": "In-scope acts (laws of the Parliamentary Assembly; rulebooks, instructions, rules of procedure and rules) listed in Službeni glasnik BiH but held back from main, each with the rule that holds it (reason) and the exact finding (detail): its text does not split cleanly into articles, its in-force day cannot be read, its Bosnian text is not served, or a later text it depends on is not read yet.",
- "count": 1694,
+ "count": 1688,
  "acts": [
   {
    "id": "",
@@ -1203,15 +1203,6 @@
    "id": "",
    "gazette": "Službeni glasnik BiH 20/02",
    "date": "2002-08-03",
-   "title": "ZAKON O IZMJENAMA I DOPUNAMA IZBORNOG ZAKONA BOSNE I HERCEGOVINE",
-   "reason": "no_text_served",
-   "detail": "no_text_served",
-   "official_url": "https://www.sluzbenilist.ba/page/i/z5hAUtSOd3k="
-  },
-  {
-   "id": "",
-   "gazette": "Službeni glasnik BiH 20/02",
-   "date": "2002-08-03",
    "title": "ZAKON O OSIGURANJU DEPOZITA U BANKAMA BOSNE I HERCEGOVINE",
    "reason": "no_text_served",
    "detail": "no_text_served",
@@ -1897,15 +1888,6 @@
    "gazette": "Službeni glasnik BiH 13/03",
    "date": "2003-05-19",
    "title": "UPUTSTVO O STATUSU OSOBA IZ SRBIJE I CRNE GORE KOJE SU PRIVREMENO PRIHVAĆENE U BOSNI I HERCEGOVINI",
-   "reason": "no_text_served",
-   "detail": "no_text_served",
-   "official_url": "https://www.sluzbenilist.ba/page/i/I0lg9qJcUUg="
-  },
-  {
-   "id": "",
-   "gazette": "Službeni glasnik BiH 13/03",
-   "date": "2003-05-19",
-   "title": "ZAKON O IZMJENAMA I DOPUNAMA ZAKONA O CENTRALNOJ BANCI BOSNE I HERCEGOVINE",
    "reason": "no_text_served",
    "detail": "no_text_served",
    "official_url": "https://www.sluzbenilist.ba/page/i/I0lg9qJcUUg="
@@ -2626,15 +2608,6 @@
    "gazette": "Službeni glasnik BiH 9/04",
    "date": "2004-03-29",
    "title": "ZAKON O IZMJENAMA I DOPUNAMA ZAKONA O VISOKOM SUDSKOM I TUŽILAČKOM VIJEĆU BOSNE I HERCEGOVINE",
-   "reason": "no_text_served",
-   "detail": "no_text_served",
-   "official_url": "https://www.sluzbenilist.ba/page/i/LOcStwiYohz4nh78h77sk="
-  },
-  {
-   "id": "",
-   "gazette": "Službeni glasnik BiH 9/04",
-   "date": "2004-03-29",
-   "title": "ZAKON O NOVIM IZMJENAMA I DOPUNAMA ZAKONA O SUDU BOSNE I HERCEGOVINE",
    "reason": "no_text_served",
    "detail": "no_text_served",
    "official_url": "https://www.sluzbenilist.ba/page/i/LOcStwiYohz4nh78h77sk="
@@ -4560,15 +4533,6 @@
    "id": "",
    "gazette": "Službeni glasnik BiH 52/05",
    "date": "2005-08-02",
-   "title": "ZAKON O IZMJENAMA I DOPUNAMA IZBORNOG ZAKONA BOSNE I HERCEGOVINE",
-   "reason": "no_text_served",
-   "detail": "no_text_served",
-   "official_url": "https://www.sluzbenilist.ba/page/i/WgG6u5zitEY="
-  },
-  {
-   "id": "",
-   "gazette": "Službeni glasnik BiH 52/05",
-   "date": "2005-08-02",
    "title": "ZAKON O IZMJENAMA ZAKONA O JAVNIM NABAVKAMA BOSNE I HERCEGOVINE",
    "reason": "no_text_served",
    "detail": "no_text_served",
@@ -5320,15 +5284,6 @@
    "reason": "no_text_served",
    "detail": "no_text_served",
    "official_url": "https://www.sluzbenilist.ba/page/i/TWqV6pjR3e4="
-  },
-  {
-   "id": "",
-   "gazette": "Službeni glasnik BiH 24/06",
-   "date": "2006-04-03",
-   "title": "ZAKON O IZMJENAMA I DOPUNAMA IZBORNOG ZAKONA BOSNE I HERCEGOVINE",
-   "reason": "no_text_served",
-   "detail": "no_text_served",
-   "official_url": "https://www.sluzbenilist.ba/page/i/2c4Mlu5UQs8="
   },
   {
    "id": "",
@@ -7426,15 +7381,6 @@
    "reason": "no_text_served",
    "detail": "no_text_served",
    "official_url": "https://www.sluzbenilist.ba/page/i/ZTDHn0JZPy4="
-  },
-  {
-   "id": "",
-   "gazette": "Službeni glasnik BiH 76/07",
-   "date": "2007-10-15",
-   "title": "ZAKON O IZMJENAMA I DOPUNAMA ZAKONA O VIJEĆU MINISTARA BOSNE I HERCEGOVINE",
-   "reason": "no_text_served",
-   "detail": "no_text_served",
-   "official_url": "https://www.sluzbenilist.ba/page/i/v2aohz4nh78h775j46ohz4nh78h77tA="
   },
   {
    "id": "",
