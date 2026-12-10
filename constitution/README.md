@@ -30,3 +30,5 @@ the former Article VI, 4 (Decisions) becomes Article VI, 5.
 - English: translation by the Office of the High Representative, Department for Legal Affairs, without its
   translator's notes: <https://www.ohr.int/wp-content/uploads/2015/12/Amendment-I-to-the-Constitution-of-Bosnia-and-Herzegovina.pdf>, sha256 `53ce1f16f5dd5483a20948abd1be0f87a1f7e6181ccc696c110f26eb74fd6054`
 - Retrieved 2026-12-10; recreated by `tools/constitution/append.py`.
+
+- [notes.json](notes.json): status notes; the European Court of Human Rights judgment in Sejdić and Finci (2009) on Articles IV and V.
