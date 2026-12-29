@@ -153,7 +153,7 @@ The High Judicial and Prosecutorial Council's appointments in the Federation of 
 | Constitutional Court decisions | `caselaw/ustavni-sud/` (git history) | 53,975 | 1997–2026; kind of decision, case number, date |
 | Bills | `bill/` | 233 | 2004–2015; only the bills that did not become law |
 | Court of BiH cases | `sudska-praksa/sud-bih/` | 1,170 | indictments 2003–2022; section, offence, dates |
-| Criminal Code of BiH | `criminal-code/README.md` | 325 articles | article titles for chart 18 |
+| Criminal Code of BiH | `kodeks/2003/criminal-code-unofficial-english/README.md` | 325 articles | article titles for chart 18 |
 
 ## Limits
 

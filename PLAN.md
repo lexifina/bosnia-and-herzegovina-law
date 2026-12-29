@@ -8,7 +8,7 @@ This is the plan for this repository, part by part, with what is published so fa
 | --- | --- | --- | --- | --- |
 | **Primary legislation** | | | | |
 | Constitution of Bosnia and Herzegovina | constitution/ | 1 of 1 text (English, 1995; Amendment I of 2009 not in it) | the Constitutional Court's English text | collecting |
-| Criminal Code (unofficial English consolidation to 47/14) | criminal-code/ | 1 of 1 | the Prosecutor's Office file | collecting |
+| Criminal Code (unofficial English consolidation to 47/14) | kodeks/2003/criminal-code-unofficial-english/ | 1 of 1 | the Prosecutor's Office file | collecting |
 | Laws of the Parliamentary Assembly, 2010-2026 | zakon/ | 199 of 228 laws · 87.3% (held: article_numbers_not_consecutive 24, text_before_first_article 3, adoption_day_inconsistent 2) | the act page's Bosnian text as published in Službeni glasnik BiH | collecting |
 | Laws of the Parliamentary Assembly, 1997-2009 | zakon/ | 0 of 453 laws · 0.0% (held: no_text_served 453) | listed in the issue pages only: the publisher serves no free text for these years | no free official text found |
 | **Secondary legislation** | | | | |

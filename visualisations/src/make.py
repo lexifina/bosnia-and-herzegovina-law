@@ -60,7 +60,7 @@ SG = [x for x in tree('sluzbeni-glasnik') if x[1].endswith('/README.md')]
 BILLS = [x for x in tree('bill') if x[1].endswith('/record.json')]
 SUD = [x for x in tree('sudska-praksa/sud-bih') if x[1].endswith('/README.md')]
 ACTF = [x for x in tree(*ACT_DIRS) if x[1].rsplit('/', 1)[-1] in ('uvod.md', 'tekst.md')]
-FIXED = [x for x in tree('constitution', 'criminal-code/README.md', 'registry/data/acts.json', 'data/laws.csv')]
+FIXED = [x for x in tree('constitution', 'kodeks/2003/criminal-code-unofficial-english/README.md', 'registry/data/acts.json', 'data/laws.csv')]
 want = [o for o, _ in SG + BILLS + SUD + ACTF + FIXED]
 have = git('cat-file', '--batch-check=%(objectname) %(objecttype)', inp=('\n'.join(want) + '\n').encode()).decode().splitlines()
 missing = [ln.split()[0] for ln in have if ln.endswith('missing')]

@@ -153,7 +153,7 @@ Imenovanja Visokog sudskog i tužilačkog vijeća u Federaciji BiH, Republici Sr
 | Odluke Ustavnog suda | `caselaw/ustavni-sud/` (git historija) | 53.975 | 1997–2026.; vrsta odluke, broj predmeta, datum |
 | Prijedlozi zakona | `bill/` | 233 | 2004–2015.; samo prijedlozi koji nisu postali zakon |
 | Predmeti Suda BiH | `sudska-praksa/sud-bih/` | 1.170 | optužnice 2003–2022.; odjel, krivično djelo, datumi |
-| Krivični zakon BiH | `criminal-code/README.md` | 325 članova | nazivi članova za grafikon 18 |
+| Krivični zakon BiH | `kodeks/2003/criminal-code-unofficial-english/README.md` | 325 članova | nazivi članova za grafikon 18 |
 
 ## Ograničenja
 

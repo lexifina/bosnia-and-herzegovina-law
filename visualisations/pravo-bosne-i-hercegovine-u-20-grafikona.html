@@ -1099,7 +1099,7 @@ chart('c18', el => {
       const colors = [cols[7], cols[0], css('--muted-mark')], names = keys.map(k => LA(SEC[k]));
       legend(el, keys.map((k, i) => ({ c: colors[i], l: names[i] })));
       splitBars(el, rows, keys, colors, names, { label: r => LA(OFFN[r.k]) + (r.art ? L(` (čl. ${r.art})`, ` (art. ${r.art})`) : ''), rowH: 24 });
-      note(el, ['sudska-praksa/sud-bih/<godina>/<predmet>/README.md (Optužnica)', 'criminal-code/README.md'], fmt(N) + L(' predmeta', ' cases'),
+      note(el, ['sudska-praksa/sud-bih/<godina>/<predmet>/README.md (Optužnica)', 'kodeks/2003/criminal-code-unofficial-english/README.md'], fmt(N) + L(' predmeta', ' cases'),
         L(`djelo se čita iz polja „Optužnica” i svrstava u grupu po nazivu (pravila u src/prep.py), bez obzira na zakonik (KZ BiH, preuzeti KZ SFRJ, entitetski zakonici); član je onaj iz Krivičnog zakona BiH. ${fmt(D.c18.none)} predmeta nema naveden opis optužnice i nisu ovdje.`,
           `the offence is read from the "Optužnica" field and grouped by its name (rules in src/prep.py), whatever the code (Criminal Code of BiH, the adopted SFRY code, entity codes); the article is the one in the Criminal Code of BiH. ${fmt(D.c18.none)} cases give no description of the indictment and are not here.`));
       table(el, [L('Djelo', 'Offence'), L('Član KZ BiH', 'Art. CC BiH'), ...names, t('total')], rows.map(r => [LA(OFFN[r.k]), r.art ? String(r.art) : '', ...keys.map(k => r[k] || 0), r.n]));

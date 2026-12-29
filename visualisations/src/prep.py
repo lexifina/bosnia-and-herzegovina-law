@@ -572,7 +572,7 @@ OUT['c17'] = {'rows': [{'y': y, **c17[y]} for y in sorted(c17)], 'n': len(CASES)
 print('c17', OUT['c17'])
 
 
-# the first offence an indictment names, in groups; the article is the one of the Criminal Code of BiH (its English title from criminal-code/)
+# the first offence an indictment names, in groups; the article is the one of the Criminal Code of BiH (its English title from kodeks/2003/criminal-code-unofficial-english/)
 OFFENCES = [('genocide', r'genocid', 171), ('cah', r'protiv čovječnosti', 172), ('wcciv', r'ratn\w* zločin\w* protiv civiln', 173),
             ('wcpow', r'ratn\w* zločin\w* protiv ratnih zarobljenik', 175), ('terror', r'terori|paravojn|parapolicij', None),
             ('wcoth', r'ratn\w* zločin|ranjenik|običaja rata|ranjavanj\w* neprijatelj', None),
